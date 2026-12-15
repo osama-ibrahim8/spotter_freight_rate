@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+~$*.docx
+freight-rate-ml-assessment-1-.pdf
+LOOM_NOTES.md
